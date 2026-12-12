@@ -2,7 +2,9 @@
 
 **Piksel fiziği, dinamik ışık ve otonom drone sürüsü. Üç etkileşimli proje tek sayfada.**
 
-**[Canlı portföyü aç ↗](https://egemen-portfoy.vercel.app)**
+[![Canlı demo · Vercel](https://img.shields.io/badge/Canl%C4%B1%20demo-Vercel-171717?style=for-the-badge&logo=vercel&logoColor=white)](https://egemen-portfoy.vercel.app)
+
+`main` dalına yapılan her push, Vercel üzerinden mevcut canlı demo adresine otomatik olarak dağıtılır.
 
 ![Portföyün masaüstü görünümü ve üç proje kartı](docs/screenshots/desktop.png)
 
