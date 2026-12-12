@@ -1,10 +1,12 @@
+**Türkçe** / [English](README.en.md)
+
 # Egemen Ulutaş — Proje Portföyü
 
 **Piksel fiziği, dinamik ışık ve otonom drone sürüsü. Üç etkileşimli proje tek sayfada.**
 
 [![Canlı demo · Vercel](https://img.shields.io/badge/Canl%C4%B1%20demo-Vercel-171717?style=for-the-badge&logo=vercel&logoColor=white)](https://egemen-portfoy.vercel.app)
 
-`main` dalına yapılan her push, Vercel üzerinden mevcut canlı demo adresine otomatik olarak dağıtılır.
+`main` dalına yapılan her push, portföyün iki dil sürümünü Vercel’de otomatik olarak günceller.
 
 ![Portföyün masaüstü görünümü ve üç proje kartı](docs/screenshots/desktop.png)
 
@@ -37,9 +39,12 @@ egemen-portfoy/
 │   ├── lumasprite.jpg         # LumaSprite Studio proje görseli
 │   └── swarm.jpg              # SwarmGCS proje görseli
 ├── docs/screenshots/
-│   ├── desktop.png            # Canlı portföyün masaüstü görünümü
-│   └── mobile.png             # Canlı portföyün mobil görünümü
-└── README.md
+│   ├── desktop.png            # Türkçe masaüstü görünümü
+│   ├── mobile.png             # Türkçe mobil görünüm
+│   ├── desktop-en.png         # İngilizce masaüstü görünümü
+│   └── mobile-en.png          # İngilizce mobil görünüm
+├── README.md                  # Türkçe dokümantasyon
+└── README.en.md               # İngilizce dokümantasyon
 ```
 
 ## Yerelde aç
