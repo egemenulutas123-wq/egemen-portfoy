@@ -30,6 +30,7 @@ Portföy, geliştirdiğim üç tarayıcı uygulamasını ortak bir giriş noktas
 ```text
 egemen-portfoy/
 ├── index.html                 # Portföy içeriği ve demo bağlantıları
+├── en/index.html              # İngilizce portföy
 ├── style.css                  # Tipografi, proje kartları ve mobil düzen
 ├── images/
 │   ├── elemental.jpg          # Elemental Sandbox proje görseli
@@ -48,7 +49,7 @@ git clone https://github.com/egemenulutas123-wq/egemen-portfoy.git
 cd egemen-portfoy
 ```
 
-`index.html` dosyasını tarayıcıda aç. Sayfa statik HTML ve CSS ile çalışır.
+Python kuruluysa proje klasöründe `python -m http.server 8000` çalıştır ve [yerel portföyü](http://127.0.0.1:8000) aç. Türkçe ve İngilizce sayfalar aynı statik CSS dosyasını ve görselleri kullanır.
 
 ## Mobil görünüm
 
