@@ -1,0 +1,55 @@
+# Egemen Ulutaş — Proje Portföyü
+
+**Piksel fiziği, dinamik ışık ve otonom drone sürüsü. Üç etkileşimli proje tek sayfada.**
+
+**[Canlı portföyü aç ↗](https://egemen-portfoy.vercel.app)**
+
+![Portföyün masaüstü görünümü ve üç proje kartı](docs/screenshots/desktop.png)
+
+## Projenin amacı
+
+Portföy, geliştirdiğim üç tarayıcı uygulamasını ortak bir giriş noktasında topluyor. Her proje kartı gerçek uygulama ekran görüntüsü, kısa açıklama, teknoloji etiketleri ve doğrudan demo bağlantısı içeriyor. Böylece ziyaretçiler uygulamaları karşılaştırıp ilgilerini çeken projeyi hemen deneyebiliyor.
+
+| Proje | Ne yapıyor? | Teknolojiler | Demo |
+| --- | --- | --- | --- |
+| **Elemental Sandbox** | 14 elementle parçacık fiziği, kimyasal tepkimeler ve ısı yayılımı deneyleri | TypeScript, Vite, Canvas 2D, TypedArray | [Aç ↗](https://elemental-sandbox-three.vercel.app) |
+| **LumaSprite Studio** | Katmanlı piksel çizimi, animasyon, normal harita ve canlı ışık önizlemesi | TypeScript, Vite, Canvas 2D, WebGL2, GLSL | [Aç ↗](https://lumasprite-studio.vercel.app) |
+| **SwarmGCS** | Waypoint, yasak bölge, formasyon ve canlı telemetriyle 12 drone simülasyonu | Python, FastAPI, WebSocket, React, TypeScript, Canvas 2D | [Aç ↗](https://swarmgcs.onrender.com) |
+
+## Portföyün teknolojileri
+
+- **HTML5** sayfa yapısını, proje kartlarını ve erişilebilir görsel açıklamalarını sağlar.
+- **CSS** masaüstünde üç sütun, dar ekranda tek sütunlu düzeni oluşturur. Klavye odak göstergeleri ve azaltılmış hareket tercihi de CSS ile ele alınır.
+- **JPEG** uygulamalardan alınmış ekran görüntülerini web için küçültülmüş biçimde sunar.
+- **Vercel** statik portföyü HTTPS üzerinden yayınlar.
+
+## Klasör yapısı
+
+```text
+egemen-portfoy/
+├── index.html                 # Portföy içeriği ve demo bağlantıları
+├── style.css                  # Tipografi, proje kartları ve mobil düzen
+├── images/
+│   ├── elemental.jpg          # Elemental Sandbox proje görseli
+│   ├── lumasprite.jpg         # LumaSprite Studio proje görseli
+│   └── swarm.jpg              # SwarmGCS proje görseli
+├── docs/screenshots/
+│   ├── desktop.png            # Canlı portföyün masaüstü görünümü
+│   └── mobile.png             # Canlı portföyün mobil görünümü
+└── README.md
+```
+
+## Yerelde aç
+
+```sh
+git clone https://github.com/egemenulutas123-wq/egemen-portfoy.git
+cd egemen-portfoy
+```
+
+`index.html` dosyasını tarayıcıda aç. Sayfa statik HTML ve CSS ile çalışır.
+
+## Mobil görünüm
+
+<img src="docs/screenshots/mobile.png" alt="Canlı portföyün tek sütunlu mobil görünümü" width="390">
+
+Canlı portföy masaüstü ve mobil Chrome’da kontrol edildi. Üç ekran görüntüsünün yüklendiği ve üç canlı demo adresinin başarılı yanıt verdiği doğrulandı.

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f0e8">
+  <meta name="description" content="Elemental Sandbox, LumaSprite Studio ve SwarmGCS. Tarayıcıda deneyebileceğin üç etkileşimli yazılım projesi.">
+  <title>Egemen Ulutaş — Projeler</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="identity" href="./"><span class="monogram" aria-hidden="true">EU</span><span>Egemen Ulutaş</span></a>
+    <nav aria-label="Sayfa"><a href="#projeler">Projeler <span aria-hidden="true">↓</span></a></nav>
+  </header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <h1 id="title">Tarayıcıda<br><em>hayata geçen</em><br class="mobile-break"> projeler.</h1>
+      <p>Piksel fiziğinden dinamik ışığa ve otonom sürü simülasyonuna. Üç projeyi doğrudan tarayıcıda deneyebilirsin.</p>
+    </section>
+    <section id="projeler" aria-labelledby="projects-title">
+      <div class="section-bar"><h2 id="projects-title">Seçili projeler</h2></div>
+      <div class="projects">
+        <article class="project elemental">
+          <a class="shot" href="https://elemental-sandbox-three.vercel.app" aria-label="Elemental Sandbox canlı demosu">
+            <img src="./images/elemental.jpg" width="960" height="630" alt="Elemental Sandbox’ta Yanardağ sahnesi ve element paleti">
+          </a>
+          <div class="info">
+            <h3>Elemental Sandbox</h3>
+            <p>14 elementle çiz, lav ve su tepkimelerini izle, patlamaların basınç dalgasını ve ısı yayılımını keşfet.</p>
+            <ul class="tech" aria-label="Teknolojiler"><li>TypeScript</li><li>Vite</li><li>Canvas 2D</li><li>TypedArray</li></ul>
+            <a class="demo" href="https://elemental-sandbox-three.vercel.app">Canlı demo<span aria-hidden="true">↗</span><span class="sr-only"> — Elemental Sandbox</span></a>
+          </div>
+        </article>
+        <article class="project luma">
+          <a class="shot" href="https://lumasprite-studio.vercel.app" aria-label="LumaSprite Studio canlı demosu">
+            <img src="./images/lumasprite.jpg" width="960" height="630" alt="LumaSprite Studio’nun piksel editöründe kristal sprite ve canlı ışık önizlemesi">
+          </a>
+          <div class="info">
+            <h3>LumaSprite Studio</h3>
+            <p>Katmanlarla piksel çiz, kareleri canlandır, Sobel normal haritasıyla ışığı test et ve sprite atlasını dışa aktar.</p>
+            <ul class="tech" aria-label="Teknolojiler"><li>TypeScript</li><li>Vite</li><li>Canvas 2D</li><li>WebGL2 / GLSL</li></ul>
+            <a class="demo" href="https://lumasprite-studio.vercel.app">Canlı demo<span aria-hidden="true">↗</span><span class="sr-only"> — LumaSprite Studio</span></a>
+          </div>
+        </article>
+        <article class="project swarm">
+          <a class="shot" href="https://swarmgcs.onrender.com" aria-label="SwarmGCS canlı demosu">
+            <img src="./images/swarm.jpg" width="960" height="630" alt="SwarmGCS uçuş haritasında drone sürüsü, yasak bölgeler ve canlı telemetri paneli">
+          </a>
+          <div class="info">
+            <h3>SwarmGCS</h3>
+            <p>12 drone’a waypoint ata, formasyonları ve rüzgârı değiştir, uçuşa kapalı bölgeler çiz ve canlı telemetriyi izle.</p>
+            <ul class="tech" aria-label="Teknolojiler"><li>Python</li><li>FastAPI</li><li>WebSocket</li><li>React / TypeScript</li><li>Canvas 2D</li></ul>
+            <a class="demo" href="https://swarmgcs.onrender.com">Canlı demo<span aria-hidden="true">↗</span><span class="sr-only"> — SwarmGCS</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap site-footer"><span>Egemen Ulutaş</span><a href="https://github.com/egemenulutas123-wq">GitHub <span aria-hidden="true">↗</span></a></footer>
+</body>
+</html>
